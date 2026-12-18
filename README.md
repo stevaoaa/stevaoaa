@@ -12,7 +12,7 @@ Senior Software Engineer and software testing specialist, with a Ph.D. in Comput
 
 **Languages:** TypeScript, Python, Java, PHP · **Back-end:** NestJS, Django, Spring Boot, REST APIs · **Cloud & DevOps:** AWS (Lambda, SQS, RDS, S3, ECS, GuardDuty, Security Hub), Docker, Kubernetes, GitLab CI · **Testing:** k6, JMeter, Selenium, Appium, Karate, RestAssured, Postman, JUnit, Pytest, PIT, EvoSuite · **Observability:** Grafana, Prometheus, Testkube
 
-### 🚀 Current projects
+### 🚀 Current side projects
 
 - **[k6-performance-kit](https://github.com/stevaoaa/k6-performance-kit)**: API performance testing kit with k6, InfluxDB and Grafana
 - **[deco-dlna-manager](https://github.com/stevaoaa/deco-dlna-manager)**: Android app to control what the TP-Link Deco router's DLNA server exposes
