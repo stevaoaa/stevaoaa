@@ -32,6 +32,11 @@ Interests: automated software testing and test oracles, mutation and metamorphic
 
 Full list on my [publications page](https://stevaoaa.github.io/publications/).
 
+### 🧑‍🏫 Co-advising
+
+- **[QuixBugs_report](https://github.com/RenataBrito/QuixBugs_report)**: undergraduate research (IC) evaluating software testing techniques and criteria for Python on the QuixBugs benchmark · REIC 2022
+- **[TCC](https://github.com/RenataBrito/TCC)**: undergraduate thesis exploring Large Language Models to identify equivalent mutants in C programs (2023)
+
 ### 🎓 Academic archive
 
 - **Teaching:** [FPTS_2024](https://github.com/stevaoaa/FPTS_2024)
